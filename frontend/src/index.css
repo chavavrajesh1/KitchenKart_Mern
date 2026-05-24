@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* 1. కేవలం బేస్/లైట్ మోడ్ వేరియబుల్స్ మాత్రమే ఇక్కడ ఉండాలి */
+@theme {
+  --color-brand-text: #6b6375;
+  --color-brand-heading: #08060d;
+  --color-brand-bg: #fff;
+  --color-brand-border: #e5e4e7;
+  --color-brand-code: #f4f3ec;
+  --color-brand-accent: #aa3bff;
+}
+
+/* 2. డార్క్ మోడ్ కోసం మీడియా క్వెరీని @theme బయట ఇలా రాయాలి */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-brand-text: #9ca3af;
+    --color-brand-heading: #f3f4f6;
+    --color-brand-bg: #16171d;
+    --color-brand-border: #2e303a;
+    --color-brand-code: #1f2028;
+    --color-brand-accent: #c084fc;
+  }
+}
+
+/* గ్లోబల్ బేస్ రీసెట్ */
+@layer base {
+  body {
+    margin: 0;
+    font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+  }
+}
